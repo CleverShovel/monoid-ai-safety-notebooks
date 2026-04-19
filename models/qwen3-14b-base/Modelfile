@@ -1,1 +1,3 @@
 FROM /mnt/c/projects/ai_safety/models/qwen3-14b-base/Qwen3-14B-Q4_K_M.gguf
+
+PARAMETER num_predict 1024
